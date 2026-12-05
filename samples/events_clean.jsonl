@@ -1,0 +1,18 @@
+{"t": "2026-12-07T09:30:30", "sym": "BBB", "type": "open", "price": "20.00"}
+{"t": "2026-12-07T09:30:40", "sym": "BBB", "type": "band", "lower": "18.00", "upper": "22.00"}
+{"t": "2026-12-07T09:31:00", "sym": "AAA", "type": "open", "price": "50.00"}
+{"t": "2026-12-07T09:31:05", "sym": "AAA", "type": "band", "lower": "47.50", "upper": "52.50"}
+{"t": "2026-12-07T09:32:00", "sym": "CCC", "type": "open", "price": "0.1000"}
+{"t": "2026-12-07T09:32:10", "sym": "CCC", "type": "band", "lower": "0.0250", "upper": "0.1750"}
+{"t": "2026-12-07T09:33:00", "sym": "DDD", "type": "open", "price": "10.10"}
+{"t": "2026-12-07T09:33:05", "sym": "DDD", "type": "band", "lower": "9.60", "upper": "10.61"}
+{"t": "2026-12-07T09:40:00", "sym": "AAA", "type": "trade", "price": "50.20", "eligible": true}
+{"t": "2026-12-07T09:41:00", "sym": "AAA", "type": "quote", "bid": "50.19", "ask": "50.21"}
+{"t": "2026-12-07T10:00:00", "sym": "CCC", "type": "quote", "bid": "0.0900", "ask": "0.0250", "flags": ["limit_state"]}
+{"t": "2026-12-07T10:00:20", "sym": "CCC", "type": "quote", "bid": "0.0900", "ask": "0.1000"}
+{"t": "2026-12-07T15:40:00", "sym": "AAA", "type": "band", "lower": "45.00", "upper": "55.00"}
+{"t": "2026-12-07T15:45:00", "sym": "BBB", "type": "band", "lower": "18.00", "upper": "22.00"}
+{"t": "2026-12-07T15:59:59", "sym": "BBB", "type": "trade", "price": "30.00", "eligible": false, "flags": ["closing"]}
+{"t": "2026-12-07T16:00:00", "sym": "AAA", "type": "close_official", "price": "50.10"}
+{"t": "2026-12-07T19:20:00", "sym": "AAA", "type": "trade", "price": "50.40"}
+{"t": "2026-12-07T21:05:00", "sym": "AAA", "type": "band", "lower": "40.08", "upper": "60.48"}
