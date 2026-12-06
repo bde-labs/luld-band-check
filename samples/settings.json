@@ -1,0 +1,39 @@
+{
+  "symbols": {
+    "AAA": {
+      "tier": 1,
+      "prev_close": "50.00",
+      "leverage": 1,
+      "etp": false
+    },
+    "BBB": {
+      "tier": 2,
+      "prev_close": "20.00",
+      "leverage": 1,
+      "etp": false
+    },
+    "CCC": {
+      "tier": 1,
+      "prev_close": "0.10",
+      "leverage": 1,
+      "etp": false
+    },
+    "DDD": {
+      "tier": 1,
+      "prev_close": "10.10",
+      "leverage": 1,
+      "etp": false
+    }
+  },
+  "rounding": {
+    "mode": "half_up",
+    "tick_ge_1": "0.01",
+    "tick_lt_1": "0.0001"
+  },
+  "early_close": null,
+  "overnight": {
+    "enabled": true,
+    "consolidated_snapshot": "19:30",
+    "negative_lower": "error"
+  }
+}

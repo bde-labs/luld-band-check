@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+run() { python3 -B -m luld_band_check --settings samples/settings.json samples/"$1" >/dev/null 2>&1; }
+python3 -B -m unittest discover -s tests -t . || fail=1
+run events_clean.jsonl || { echo "expected exit 0 for the clean sample"; fail=1; }
+run events_bad.jsonl
+[ $? -eq 1 ] || { echo "expected exit 1 for samples/events_bad.jsonl"; fail=1; }
+run events_float.jsonl
+[ $? -eq 2 ] || { echo "expected exit 2 for samples/events_float.jsonl"; fail=1; }
+python3 -B -m luld_band_check --bogus >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for --bogus"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail
